@@ -1,6 +1,9 @@
 {
-  "name": "job-1",
+  "name": "claimguard-ai",
   "version": "0.1.0",
+  "description": "AI-powered insurance claim deduction analyzer using Gemini 2.0 Flash.",
+  "author": "Shahid",
+  "keywords": ["insurance", "ai", "nextjs", "gemini", "tailwind"],
   "private": true,
   "scripts": {
     "dev": "next dev",
