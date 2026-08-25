@@ -1,6 +1,6 @@
 # ClaimGuard-AI (Insurance Deduction Analyzer)
 
-An AI-powered insurance claim dashboard built to autonomously analyze, validate, and categorize claim deductions. By leveraging Google Gemini 1.5 Flash and Supabase, it extracts key data from claims and assigns confidence scores to help human operators dispute invalid deductions faster.
+An AI-powered insurance claim dashboard built to autonomously analyze, validate, and categorize claim deductions. By leveraging Google Gemini 3.5 Flash and Supabase, it extracts key data from claims and assigns confidence scores to help human operators dispute invalid deductions faster.
 
 ## 🎯 Purpose
 To streamline the insurance claims review process. ClaimGuard-AI replaces manual chart reviews by identifying valid vs. disputed deductions, recovering lost revenue for healthcare providers and vendors.
@@ -13,7 +13,7 @@ flowchart TD
     UI -->|API Request| API[Next.js API Route]
     
     subgraph AI Pipeline
-        API -->|Send Claim Text| LLM[Gemini 1.5 Flash]
+        API -->|Send Claim Text| LLM[Gemini 3.5 Flash]
         LLM -->|Extract & Validate| API
     end
     
